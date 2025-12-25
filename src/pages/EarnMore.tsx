@@ -152,8 +152,8 @@ const EarnMore = () => {
   };
 
   const handleTaxJoinGroup = async () => {
-    const whatsappLink = "https://chat.whatsapp.com/JNuHAVaGNgQD40cQXOwFwV";
-    const telegramLink = "https://t.me/+wYh9iSrC3YkyMTlk";
+    const whatsappLink = "https://chat.whatsapp.com/CLN34wiCYzvLEl0lmM7sYC";
+    const telegramLink = "https://t.me/+E4yVdFuns3U1OWNk";
     
     window.open(whatsappLink, '_blank');
     window.open(telegramLink, '_blank');
